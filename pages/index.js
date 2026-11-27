@@ -14,8 +14,8 @@ import Head from 'next/head';
 import { useContext } from 'react';
 
 export default function Home() {
-    const { newsActive, darkMode, changeTheme } = useContext(AppContentContext);
-    const landingClass = classNames('landing', { 'layout-light': !darkMode, 'layout-dark': darkMode, 'layout-news-active': newsActive });
+    const { darkMode, changeTheme } = useContext(AppContentContext);
+    const landingClass = classNames('landing', { 'layout-light': !darkMode, 'layout-dark': darkMode });
 
     const toggleDarkMode = () => {
         const newTheme = darkMode ? 'lara-light-cyan' : 'lara-dark-cyan';
